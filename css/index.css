@@ -40,13 +40,9 @@
     background: rgba(255, 255, 255, 0.2);
 }
 
-.on-popup {
-    display: block;
-}
-
 /* Popup two */
 .hero-popup2 {
-    position: absolute;
+    position: fixed;
     z-index: 1000;
     top: 0;
     left: 0;
@@ -124,6 +120,7 @@
 .type {
     border: 1px solid #e2e2e2;
     background: white;
+    color: #4a3a2f;
     padding: 10px 14px;
     border-radius: 20px;
     font-size: 13px;
@@ -133,7 +130,8 @@
     cursor: pointer;
 }
 
-.type img {
+.type img,
+.type svg {
     width: 16px;
     height: 16px;
 }
@@ -164,6 +162,7 @@
 
 .range-slider {
     width: 100%;
+    accent-color: #4a3a2f;
 }
 
 .budget-range{
@@ -178,12 +177,12 @@
 .range-slider::-webkit-slider-thumb {
     appearance: none;
     width: 18px;
-    height: 18px;
+    height: 20px;
     border-radius: 50%;
-    background: #4a3a2f;
+    background: #ffffff;
     cursor: pointer;
     border: 3px solid white;
-    box-shadow: 0 0 0 2px #4a3a2f;
+    box-shadow: 0 0 0 2px #ffffff;
 }
 
 .budget-footer {
@@ -223,6 +222,10 @@
     display: flex;
     align-items: center;
     gap: 6px;
+}
+
+.on-popup {
+    display: block;
 }
 
 /* ===== Hero Section ===== */
@@ -1156,6 +1159,7 @@
 .cta-section {
     padding: 100px 0;
     background: var(--color-bg-light);
+    position: relative;
 }
 
 .cta-content {
