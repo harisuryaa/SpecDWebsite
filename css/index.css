@@ -458,7 +458,8 @@
 /* Building Showcase */
 .building-showcase {
     position: absolute;
-    top: clamp(100px, 50vh, 200px);
+    top: auto;
+    bottom: clamp(40px, 11vh, 120px);
     left: clamp(-120px, -5vw, -40px);
     right: clamp(-80px, -5vw, -40px);
     z-index: 2;
@@ -466,8 +467,11 @@
 
 .building-showcase>img {
     width: 150%;
-    height: clamp(480px, 35vh, 500px);
+    height: clamp(420px, 35vh, 480px);
     object-fit: contain;
+    object-position: bottom;
+    /* Grounding: soft contact shadow under the house so it sits on the field */
+    filter: drop-shadow(0 18px 16px rgba(34, 24, 18, 0.45));
 }
 
 .hotspots .hotspot {
