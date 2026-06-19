@@ -4,8 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SPECD - Specific Designs. We craft custom homes with unique design and ergonomics. Premium residential and commercial architecture projects.">
-    <title>SPECD - Specific Designs | Custom Home Architecture</title>
+    <meta name="description" content="SpecD (Specific Designs) builds luxury custom homes across Coimbatore, Salem & Rasipuram. Bespoke residential architecture with unique design and ergonomics.">
+    <title>Luxury Home Architects in Coimbatore, Salem & Rasipuram | SpecD</title>
+
+    <!-- Canonical & indexing -->
+    <link rel="canonical" href="https://www.specificdesigns.in/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#1B2A4A">
+
+    <!-- Hero LCP image preload -->
+    <link rel="preload" as="image" href="Assets/SpecD - Bg (1) 1.webp" fetchpriority="high">
 
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -14,9 +22,19 @@
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="SPECD - Specific Designs | Custom Home Architecture">
-    <meta property="og:description" content="SPECD - Specific Designs. We craft custom homes with unique design and ergonomics. Premium residential and commercial architecture projects.">
-    <meta property="og:image" content="icon-512x512.png">
+    <meta property="og:site_name" content="SPECD - Specific Designs">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://www.specificdesigns.in/">
+    <meta property="og:title" content="Luxury Home Architects in Coimbatore, Salem & Rasipuram | SpecD">
+    <meta property="og:description" content="SpecD (Specific Designs) builds luxury custom homes across Coimbatore, Salem & Rasipuram with unique design and ergonomics.">
+    <meta property="og:image" content="https://www.specificdesigns.in/icon-512x512.png">
+    <meta property="og:image:alt" content="SpecD - Specific Designs logo">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Luxury Home Architects in Coimbatore, Salem & Rasipuram | SpecD">
+    <meta name="twitter:description" content="SpecD (Specific Designs) builds luxury custom homes across Coimbatore, Salem & Rasipuram with unique design and ergonomics.">
+    <meta name="twitter:image" content="https://www.specificdesigns.in/icon-512x512.png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,6 +49,56 @@
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Structured data: Organization + LocalBusiness + WebSite
+         TODO (owner): replace the placeholder telephone, email, streetAddress,
+         postalCode and the two sameAs social URLs below with real values. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["ProfessionalService", "HomeAndConstructionBusiness"],
+          "@id": "https://www.specificdesigns.in/#business",
+          "name": "SpecD - Specific Designs",
+          "alternateName": "SpecD",
+          "url": "https://www.specificdesigns.in/",
+          "logo": "https://www.specificdesigns.in/icon-512x512.png",
+          "image": "https://www.specificdesigns.in/icon-512x512.png",
+          "description": "Luxury custom home architecture and design studio creating bespoke residences across Coimbatore, Salem and Rasipuram, Tamil Nadu.",
+          "founder": { "@type": "Person", "name": "Bhagiya Raj", "jobTitle": "Managing Director" },
+          "knowsAbout": ["Luxury home design", "Residential architecture", "Custom homes", "Interior design"],
+          "priceRange": "₹₹₹",
+          "telephone": "+91-00000-00000",
+          "email": "hello@specificdesigns.in",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "TODO street address",
+            "addressLocality": "Coimbatore",
+            "addressRegion": "Tamil Nadu",
+            "postalCode": "TODO",
+            "addressCountry": "IN"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Coimbatore" },
+            { "@type": "City", "name": "Salem" },
+            { "@type": "City", "name": "Rasipuram" }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/TODO",
+            "https://www.facebook.com/TODO"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.specificdesigns.in/#website",
+          "url": "https://www.specificdesigns.in/",
+          "name": "SpecD - Specific Designs",
+          "publisher": { "@id": "https://www.specificdesigns.in/#business" }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -39,7 +107,7 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo">
-                    <img src="Icons/black-horizontal-with-blue-logo.png" alt="SPECD Logo">
+                    <img width="269" height="60" src="Icons/black-horizontal-with-blue-logo.webp" alt="SPECD Logo">
                 </div>
                 <nav class="main-nav">
                     <ul class="nav-links">
@@ -68,12 +136,12 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-background">
-            <img src="Assets/SpecD - Bg (1) 1.png" alt="Mountain Background">
+            <img fetchpriority="high" width="1440" height="882" src="Assets/SpecD - Bg (1) 1.webp" alt="Mountain Background">
             <div class="hero-overlay"></div>
         </div>
         <div class="hero-main">
             <div class="hero-popup1">
-                <img src="Assets/projectImage5.png" class="popup-img" alt="popup-img">
+                <img loading="lazy" decoding="async" width="2400" height="1248" src="Assets/projectImage5.webp" class="popup-img" alt="popup-img">
                 <button class="popup-close-btn">X</button>
             </div>
             <div class="hero-popup2">
@@ -102,26 +170,26 @@
 
                         <div class="project-types">
                             <button type="button" class="type active">
-                                <img src="Icons/Home.png"> Luxury Home
+                                <img loading="lazy" decoding="async" width="32" height="32" src="Icons/Home.webp"> Luxury Home
                             </button>
 
                             <button type="button" class="type">
-                                <img src="Icons/Institutional.png"> Institutional Buildings
+                                <img loading="lazy" decoding="async" width="32" height="32" src="Icons/Institutional.webp"> Institutional Buildings
                             </button>
 
                             <button type="button" class="type">
-                                <img src="Icons/Corporate.png"> Corporate Buildings
+                                <img loading="lazy" decoding="async" width="32" height="32" src="Icons/Corporate.webp"> Corporate Buildings
                             </button>
 
                             <button type="button" class="type">
-                                <img src="Icons/Other.png"> Other
+                                <img loading="lazy" decoding="async" width="32" height="32" src="Icons/Other.webp"> Other
                             </button>
                         </div>
 
                         <div class="budget-label">
                             <span>Project Budget</span>
                             <span class="budget-value">
-                                <img src="Icons/Wallet.png" class="wallet-icon"> ₹2 Cr
+                                <img loading="lazy" decoding="async" width="30" height="30" src="Icons/Wallet.webp" class="wallet-icon"> ₹2 Cr
                             </span>
                         </div>
 
@@ -135,7 +203,7 @@
                         <button class="callback-btn">Get a Callback</button>
 
                         <div class="popup-footer">
-                            <img src="Icons/Info.png" class="info-icon">
+                            <img loading="lazy" decoding="async" width="32" height="32" src="Icons/Info.webp" class="info-icon">
                             We handle premium projects from ₹2 Cr onwards. Your details stay private.
                         </div>
 
@@ -179,12 +247,12 @@
                                         <path d="M10 6L0 12V0L10 6Z" fill="white" />
                                     </svg>
                                 </div>
-                                <img src="Assets/Bedroom.png" alt="Room Tour Preview">
+                                <img loading="lazy" decoding="async" width="75" height="59" src="Assets/Bedroom.webp" alt="Room Tour Preview">
                             </div>
                         </div>
                     </div>
                     <div class="building-showcase">
-                        <img src="Assets/LandingPageBuilding.png" alt="3D Building Design">
+                        <img loading="lazy" decoding="async" width="698" height="353" src="Assets/LandingPageBuilding.webp" alt="3D Building Design">
                         <div class="hotspots">
                             <span class="hotspot" style="top: 50%; left: 45%;"></span>
                             <span class="hotspot" style="top: 50%; left: 60%;"></span>
@@ -204,14 +272,14 @@
                         <p>Working with verified<br>suppliers</p>
                         </div>
                     <div class="interior-preview">
-                        <img src="Assets/TilesImage.png" alt="Interior Preview">
+                        <img loading="lazy" decoding="async" width="309" height="209" src="Assets/TilesImage.webp" alt="Interior Preview">
                         </div>
                 </div>
                 <div class="hero-bottom-right">
                     <div class="customers-stat">
                         <div class="customer-avatars">
-                            <img src="Assets/Ellipse_283-removebg-preview 1.png" alt="Customer">
-                            <img src="Assets/Ellipse_284-removebg-preview 1.png" alt="Customer">
+                            <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_283-removebg-preview 1.webp" alt="Customer">
+                            <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_284-removebg-preview 1.webp" alt="Customer">
                         </div>
                         <span class="stat-number">12m+</span>
                         <span class="stat-label">Customers</span>
@@ -274,7 +342,7 @@
                                 </a>
                             </div>
                             <div class="stat-card-image">
-                                <img src="Assets/BuildingSection2.png" alt="Building">
+                                <img loading="lazy" decoding="async" width="218" height="296" src="Assets/BuildingSection2.webp" alt="Building">
                             </div>
                         </div>
                     </div>
@@ -293,7 +361,7 @@
             </div>
             <div class="projects-grid">
                 <div class="project-card large">
-                    <img src="Assets/Section3Building1.png" alt="Modern Building Project">
+                    <img loading="lazy" decoding="async" width="615" height="615" src="Assets/Section3Building1.webp" alt="Modern Building Project">
                     <button class="favorite-btn active">
                         <svg width="20" height="18" viewBox="0 0 20 18" fill="currentColor">
                             <path
@@ -302,7 +370,7 @@
                     </button>
                 </div>
                 <div class="project-card">
-                    <img src="Assets/Section3Building2.png" alt="Commercial Building">
+                    <img loading="lazy" decoding="async" width="616" height="297" src="Assets/Section3Building2.webp" alt="Commercial Building">
                     <button class="favorite-btn">
                         <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
                          <path d="M12 21s-7.5-4.6-10-9.3C-0.4 7.4 2.4 3 6.5 3c2.1 0 3.9 1.1 5.5 3 1.6-1.9 3.4-3 5.5-3 4.1 0 6.9 4.4 4.5 8.7C19.5 16.4 12 21 12 21z"/>
@@ -310,7 +378,7 @@
                     </button>
                 </div>
                 <div class="project-card">
-                    <img src="Assets/Section3Building3.png" alt="Residential Complex">
+                    <img loading="lazy" decoding="async" width="297" height="297" src="Assets/Section3Building3.webp" alt="Residential Complex">
                     <button class="favorite-btn">
                         <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
                          <path d="M12 21s-7.5-4.6-10-9.3C-0.4 7.4 2.4 3 6.5 3c2.1 0 3.9 1.1 5.5 3 1.6-1.9 3.4-3 5.5-3 4.1 0 6.9 4.4 4.5 8.7C19.5 16.4 12 21 12 21z"/>
@@ -318,7 +386,7 @@
                     </button>
                 </div>
                 <div class="project-card">
-                    <img src="Assets/Section3Building4.png" alt="Office Building">
+                    <img loading="lazy" decoding="async" width="297" height="297" src="Assets/Section3Building4.webp" alt="Office Building">
                     <button class="favorite-btn">
                         <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
                          <path d="M12 21s-7.5-4.6-10-9.3C-0.4 7.4 2.4 3 6.5 3c2.1 0 3.9 1.1 5.5 3 1.6-1.9 3.4-3 5.5-3 4.1 0 6.9 4.4 4.5 8.7C19.5 16.4 12 21 12 21z"/>
@@ -342,7 +410,7 @@
     <!-- Testimonials Section -->
     <section class="testimonials-section">
         <div class="testimonials-background">
-            <img src="Assets/TestimonialsBackground.png" alt="Modern Building">
+            <img loading="lazy" decoding="async" width="1439" height="959" src="Assets/TestimonialsBackground.webp" alt="Modern Building">
         </div>
         <div class="testimonials-header">
             <h2 class="testimonials-title">What Our Clients Say</h2>
@@ -366,7 +434,7 @@
                         </div>
                     </div>
                     <div class="client-info">
-                        <img src="Assets/Ellipse_283-removebg-preview 1.png" alt="Aditi Sharma" class="client-avatar">
+                        <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_283-removebg-preview 1.webp" alt="Aditi Sharma" class="client-avatar">
                         <div class="client-details">
                             <span class="client-person-name">Aditi Sharma</span>
                             <span class="client-title">PRINCIPAL</span>
@@ -389,7 +457,7 @@
                         </div>
                     </div>
                     <div class="client-info">
-                        <img src="Assets/Ellipse_284-removebg-preview 1.png" alt="Ravi Kumar" class="client-avatar">
+                        <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_284-removebg-preview 1.webp" alt="Ravi Kumar" class="client-avatar">
                         <div class="client-details">
                             <span class="client-person-name">Ravi Kumar</span>
                             <span class="client-title">CEO</span>
@@ -412,7 +480,7 @@
                         </div>
                     </div>
                     <div class="client-info">
-                        <img src="Assets/Ellipse_283-removebg-preview 1.png" alt="Sofia Patel" class="client-avatar">
+                        <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_283-removebg-preview 1.webp" alt="Sofia Patel" class="client-avatar">
                         <div class="client-details">
                             <span class="client-person-name">Sofia Patel</span>
                             <span class="client-title">DIRECTOR</span>
@@ -436,7 +504,7 @@
                         </div>
                     </div>
                     <div class="client-info">
-                        <img src="Assets/Ellipse_283-removebg-preview 1.png" alt="Aditi Sharma" class="client-avatar">
+                        <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_283-removebg-preview 1.webp" alt="Aditi Sharma" class="client-avatar">
                         <div class="client-details">
                             <span class="client-person-name">Aditi Sharma</span>
                             <span class="client-title">PRINCIPAL</span>
@@ -459,7 +527,7 @@
                         </div>
                     </div>
                     <div class="client-info">
-                        <img src="Assets/Ellipse_284-removebg-preview 1.png" alt="Ravi Kumar" class="client-avatar">
+                        <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_284-removebg-preview 1.webp" alt="Ravi Kumar" class="client-avatar">
                         <div class="client-details">
                             <span class="client-person-name">Ravi Kumar</span>
                             <span class="client-title">CEO</span>
@@ -482,7 +550,7 @@
                         </div>
                     </div>
                     <div class="client-info">
-                        <img src="Assets/Ellipse_283-removebg-preview 1.png" alt="Sofia Patel" class="client-avatar">
+                        <img loading="lazy" decoding="async" width="45" height="45" src="Assets/Ellipse_283-removebg-preview 1.webp" alt="Sofia Patel" class="client-avatar">
                         <div class="client-details">
                             <span class="client-person-name">Sofia Patel</span>
                             <span class="client-title">DIRECTOR</span>
@@ -561,7 +629,7 @@
                     </div>
                 </div>
                 <div class="cta-right">
-                    <img src="Assets/Section5Building1.png" alt="Architecture Project">
+                    <img loading="lazy" decoding="async" width="615" height="618" src="Assets/Section5Building1.webp" alt="Architecture Project">
                 </div>
             </div>
         </div>
@@ -577,7 +645,7 @@
             <div class="blog-grid">
                 <article class="blog-card">
                     <div class="blog-image">
-                        <img src="Assets/Section6Building1.png" alt="Good Design">
+                        <img loading="lazy" decoding="async" width="393" height="393" src="Assets/Section6Building1.webp" alt="Good Design">
                     </div>
                     <div class="blog-content">
                         <div class="blog-meta">
@@ -606,7 +674,7 @@
 
                 <article class="blog-card">
                     <div class="blog-image">
-                        <img src="Assets/Section6Building2.png" alt="Building Mistakes">
+                        <img loading="lazy" decoding="async" width="393" height="393" src="Assets/Section6Building2.webp" alt="Building Mistakes">
                     </div>
                     <div class="blog-content">
                         <div class="blog-meta">
@@ -636,7 +704,7 @@
 
                 <article class="blog-card">
                     <div class="blog-image">
-                        <img src="Assets/Section6Building3.png" alt="Modern Interior">
+                        <img loading="lazy" decoding="async" width="393" height="393" src="Assets/Section6Building3.webp" alt="Modern Interior">
                     </div>
                     <div class="blog-content">
                         <div class="blog-meta">
@@ -682,7 +750,7 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <div class="logo">
-                        <img src="Icons/white-horizontal-with-blue-logo.png" alt="SPECD Logo">
+                        <img width="269" height="61" src="Icons/white-horizontal-with-blue-logo.webp" alt="SPECD Logo">
                     </div>
                     <p class="footer-desc">SPECD (Specific Designs) — We craft custom homes with unique design and ergonomics. Premium residential and commercial architecture.</p>
                     <div class="social-links">
