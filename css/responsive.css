@@ -10,24 +10,19 @@
     }
 
     .hero-right {
-        max-width: 620px;
-        min-height: 550px;
+        max-width: 640px;
     }
 
     .hero-card {
-        padding: 28px 32px 250px 32px;
+        padding: 26px 30px 28px;
     }
 
     .card-title {
         font-size: 28px;
     }
 
-    .building-showcase {
-        top: clamp(100px, 14vh, 140px);
-    }
-
     .building-showcase>img {
-        height: clamp(260px, 32vh, 420px);
+        height: clamp(190px, 21vw, 280px);
     }
 }
 
@@ -42,8 +37,7 @@
     }
 
     .hero-right {
-        max-width: 520px;
-        min-height: clamp(400px, 55vh, 500px);
+        max-width: 540px;
     }
 
     .hero-title span {
@@ -51,21 +45,15 @@
     }
 
     .hero-card {
-        padding: 25px 28px clamp(180px, 25vh, 240px) 28px;
+        padding: 24px 26px 26px;
     }
 
     .card-title {
         font-size: 24px;
     }
 
-    .building-showcase {
-        top: clamp(90px, 13vh, 130px);
-        left: -30px;
-        right: -30px;
-    }
-
     .building-showcase>img {
-        height: clamp(240px, 30vh, 360px);
+        height: clamp(200px, 30vw, 300px);
     }
 
     .hero-bottom {
@@ -160,16 +148,17 @@
     .hero-right {
         flex: none;
         width: 100%;
-        max-width: 500px;
-        min-height: 450px;
+        max-width: 520px;
     }
 
     .hero-card {
-        position: relative;
+        padding: 24px 22px 26px;
+        border-radius: 24px 48px 24px 24px;
+    }
+
+    .card-top {
         flex-direction: column;
-        gap: 20px;
-        padding: 25px 25px 200px 25px;
-        border-radius: 25px 50px 25px 25px;
+        gap: 16px;
     }
 
     .card-header {
@@ -178,9 +167,7 @@
     }
 
     .room-tour {
-        position: absolute;
-        top: 20px;
-        right: 20px;
+        text-align: left;
     }
 
     .card-title {
@@ -188,16 +175,12 @@
     }
 
     .building-showcase {
-        position: relative;
-        top: auto;
-        left: auto;
-        right: auto;
-        margin-top: clamp(-300px, -22vh, -150px);
+        margin-top: 6px;
     }
 
     .building-showcase>img {
         width: 100%;
-        height: clamp(220px, 28vh, 340px);
+        height: clamp(180px, 46vw, 260px);
     }
 
     .phone-input {
@@ -343,7 +326,7 @@
     }
 
     .hero-card {
-        padding: 20px 20px 180px 20px;
+        padding: 22px 20px 24px;
     }
 
     .card-tabs {
@@ -365,12 +348,8 @@
         height: 35px;
     }
 
-    .building-showcase {
-        margin-top: clamp(-180px, -20vh, -140px);
-    }
-
     .building-showcase>img {
-        height: clamp(200px, 26vh, 300px);
+        height: clamp(170px, 44vw, 240px);
     }
 
     .hero-bottom-content {
